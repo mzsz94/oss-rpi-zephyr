@@ -1,0 +1,5 @@
+west:
+  command: ../ethw6300/.venv/bin/west build -p always -s ../ethw6300 -b rp2350_w6300_evb/rp2350a/hazard3
+    -- -DBOARD_ROOT=/home/suzinee_u/workspace/rpi-zephyr/ethw6300
+  topdir: /home/suzinee_u/workspace/rpi-zephyr/zephyrproject
+  version: 1.5.0
